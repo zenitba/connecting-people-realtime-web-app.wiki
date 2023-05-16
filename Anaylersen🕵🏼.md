@@ -1,3 +1,3 @@
 ## Doel opdracht 🎯 
 
-### User stories 👥
+### User story👥
