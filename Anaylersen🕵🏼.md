@@ -1,3 +1,3 @@
-## Doel opdracht 🎯 - Opdrachtgever 🥜
+## Doel opdracht 🎯 
 
 ### User stories 👥
