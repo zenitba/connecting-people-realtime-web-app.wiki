@@ -1,6 +1,18 @@
 ## Schetsen📝
+### _Amber's Figma ontwerpen_
 
-### Roelie's Figma ontwerpen
+### _Zenit's Figma ontwerpen_
+
+**1ste Ontwerp**
+
+<img width="491" alt="Schermafbeelding 2023-05-21 om 18 32 48" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/4424ffce-a06b-430d-9dac-f7a12a26d4e8">
+
+**Definitieve Ontwerp**
+
+<img width="496" alt="Schermafbeelding 2023-05-23 om 21 01 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/4c2a8ddb-3f54-486c-8e40-b864656fb77f">
+
+
+### _Roelie's Figma ontwerpen_
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/f29842f4-9752-458d-a3e9-98ffed276b58)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/530a8f1c-9830-445f-b142-26cd38e5d776)
@@ -13,3 +25,4 @@
 
 
 ## Figma Wireflow🔗
+
