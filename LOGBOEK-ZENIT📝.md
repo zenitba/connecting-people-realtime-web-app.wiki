@@ -23,8 +23,29 @@ Vandaag hadden we ook een workshop over Ui Stack de 2de deeltaak. De deeltaak ho
 
 >https://github.com/zenitba/connecting-people-ui-stack
 
+We proberen ook elke schooldag een kleine meeting te houden kijken hoe veder iemand is ook er problemen zijn waar we tegen aan lopen en nieuwe ideeën/mogelijkheden proberen we gezamenlijk uit te werken bij een whiteboard aan onze tafel.
+
 # W1 VRIJDAG 19-5-2023✅
 
-Vrijdag waren we vrij.
+Vrijdag waren we vrij. Deze sprint werken we uit 1 bestand dus ik ben de main beheerde.
+Vrijdag heb ik voornamelijk bezig gehouden met de basis al in vs code te zetten zoals de packages de modeomgeving de verschillenden bestanden van ejs.
+Nadat de basis al erin zat ben ik begonnen met coderen we hadden al een goede head en footer dus die had ik gekopieerd uit de vorige bestand. Ik heb uit de performance resultaat van de loader gelezen dat een gif bestand beste is om te converteren dan presenteer hij beter bij de performance test.
+Ik heb gif en andere image.png convert naar webp.
 
 # W2 MAANDAG 22-5-2023✅
+
+Vandaag hadden we een workshop over Publisher and Subscriber.
+
+Ik ben benieuwd of we deze methode kunnen toepassen op de statische nieuwsbrief die we al hadden ik heb die taak na overleggen opgenomen kijk of we pubsub kunnen maken.
+De rest van de middag hield ik mijn bezig met de opmaak van de homepage na tientallen schetsen en canvas bestanden heb ik een definitieve schets gemaakt en die ben ik gaan uitwerken.
+Ik ben eerst begonnen met Mobile First te coderen.
+
+De homepage wordt statisch zodat de gebruiker een beeld kan inbeelden voordat hij gelijk een chat ziet.
+Ik probeer zoveel mogelijk te pushen met duidelijk uitleg bij elke comit en bij het pushen met ik het nog aan mijn teamleden.
+
+**Mobile First**
+
+<img width="197" alt="Schermafbeelding 2023-05-23 om 20 49 27" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/8f0d2546-a3dd-4b48-8914-4c90e8daa987">
+
+
+# W2 WOENSDAG 23-5-2023✅
