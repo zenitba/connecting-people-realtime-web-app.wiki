@@ -1,6 +1,6 @@
 ## Doel opdracht 🎯 
 
-## Team Canvas
+## Team Canvas📝
 
 We hebben een team canvas ingevuld om onze doelen en afspraken te bespreken te noteren. De afspraken die wij het belangrijkst vinden hebben we hieronder genoteerd:
 
@@ -17,6 +17,7 @@ Onze volledige Team Canvas kan je hieronder bekijken:
 
 ![MicrosoftTeams-image](https://user-images.githubusercontent.com/101579892/233571471-efa4b4f6-20b2-4e72-bec3-856a8d4a6c20.png)
 
+## TakenVerdeling
 
 ### User story👥
 We hebben elke user story bekeken en ook besproken welke userstory best past bij de opdracht de userstory die we hebben gekozen is `2#Connection tussen Vini Minions`.
