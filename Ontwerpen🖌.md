@@ -1,4 +1,9 @@
 ## Schetsen📝
+
+De takenverdeling is
+Chatroom-Amber
+Animatie Chatroom-Roellie
+Homepage-Zenit
 ### _Amber's Figma ontwerpen_
 
 ### _Zenit's Figma ontwerpen_
