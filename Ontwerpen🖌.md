@@ -27,6 +27,7 @@ Homepage-Zenit
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/9e807415-54d3-4b10-9ce5-a5e247731268)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/5894fc8c-a3c6-43e8-b8c0-57841e51269f)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/4c7071cc-9cb4-4216-a63a-cb9a9d64a760)
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/10864e2a-882d-4868-97a2-965d5121eb45)
 
 
 ## Figma Wireflow🔗
