@@ -1,12 +1,8 @@
 ## Schetsen📝
 
-De takenverdeling is
-Chatroom-Amber
-Animatie Chatroom-Roellie
-Homepage-Zenit
-### _Amber's Figma ontwerpen_
+### _Amber's Figma ontwerpen Chatroom_
 
-### _Zenit's Figma ontwerpen_
+### _Zenit's Figma ontwerpen Homepage Community_
 
 **1ste Ontwerp**
 
@@ -17,7 +13,7 @@ Homepage-Zenit
 <img width="496" alt="Schermafbeelding 2023-05-23 om 21 01 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/4c2a8ddb-3f54-486c-8e40-b864656fb77f">
 
 
-### _Roelie's Figma ontwerpen_
+### _Roelie's Figma ontwerpen Homepage/Realtime animatie_
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/f29842f4-9752-458d-a3e9-98ffed276b58)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/530a8f1c-9830-445f-b142-26cd38e5d776)
