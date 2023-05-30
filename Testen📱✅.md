@@ -15,6 +15,11 @@ Ik heb even een lighthouse test gedaan voor de performance. Gelukkig kwam hier a
 
 ### Community page performance lighthouse test
 
+Bij de test van de community page was ook een aardig hoge score, met onder andere dezelfde verbeterpunten als hierboven maar ook nog andere aandachtspunten zoals:
+
+* Het opschonen van de CSS, haal ongebruikte CSS en witruimtes weg voor een snellere laadtijd.
+* Enable text compression.
+
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/1b2489e8-0810-4942-823a-a2cbb9539283)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/b1293b3f-2bea-4afe-8c9b-719bc8552de1)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/28dfed1d-f9f7-4db7-9e1b-351eec577197)
