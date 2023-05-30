@@ -2,6 +2,13 @@
 
 ### Index performance lighthouse test
 
+Ik heb even een lighthouse test gedaan voor de performance. Gelukkig kwam hier al een hoog percentage uit wat betekend dat het al best wel goed is, maar er zouden nog enkele dingen beter kunnen: 
+
+* Betere afmetingen van de afbeeldingen om de laadsnelheid te verbeteren.
+* Zo min mogelijk externe URL bronnen gebruiken die laadtijd vertragen.
+* Geef elke image, inclusief logo's een width en height mee in de HTML.
+* Maak gebruik van font-display: swap om zo te voorkomen dat er geen tekst te zien is als er nog geladen wordt.
+
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/b9f11720-2635-41f7-b2ab-1a2a10396081)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/a490a737-a4bd-4bbb-aeb4-a5713457e158)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/de4217ba-9650-4c86-b43f-2e5ee84d2e7d)
