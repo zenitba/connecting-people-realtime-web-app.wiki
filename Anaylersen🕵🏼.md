@@ -1,5 +1,9 @@
 ## Doel opdracht 🎯 
 
+>Je maakt in deze leertaak een real-time applicatie waarmee mensen direct met elkaar in verbinding staan om te chatten, berichten te sturen, vragen te stellen, een chatbot te gebruiken, of iets anders.
+
+>De focus van deze sprint ligt op het maken van multi-user omgeving door het opzetten van een real-time verbinding tussen client en server.
+
 ## Team Canvas📝
 
 We hebben een team canvas ingevuld om onze doelen en afspraken te bespreken te noteren. De afspraken die wij het belangrijkst vinden hebben we hieronder genoteerd:
@@ -18,6 +22,29 @@ Onze volledige Team Canvas kan je hieronder bekijken:
 ![MicrosoftTeams-image](https://user-images.githubusercontent.com/101579892/233571471-efa4b4f6-20b2-4e72-bec3-856a8d4a6c20.png)
 
 ## TakenVerdeling
+
+### Zenit
+
+* Header
+* Footer
+* Loader spinner
+* Nodeomgeving
+* Community pagina (statisch homepage2.0)
+
+### Roelie
+* Index.ejs homepage geconnect aan de community page.
+* UI states
+* Chat opmaak
+### Amber
+
+* Realtime Chat
+* UI states
+
+**Regels**:
+
+*  Aangeven aan de anderen als je gaat commiten (we werken allemaal via de main branch)
+*  Goede commit omschrijving meegeven.
+*  Goede duidelijke classnames voor overzichtelijkheid.
 
 ### User story👥
 We hebben elke user story bekeken en ook besproken welke userstory best past bij de opdracht de userstory die we hebben gekozen is `2#Connection tussen Vini Minions`.
