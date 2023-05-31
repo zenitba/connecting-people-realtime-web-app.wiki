@@ -54,9 +54,20 @@ Uit de accessibility test van de index kwamen nog een aantal verbeterpunten naar
   </ul>
 ```
 * Zorg ervoor dat je de header elementen h1 tot h6 in de goede volgorde gebruikt voor een goede semantiek.
+* Voor en achtergrond kleuren hebben te weinig contrast, dit komt door de licht blauwe vini mini kleur.
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/525687b5-0c77-4cd7-8e9b-c5b2bfbb7f4b)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/157ae12f-7701-4b33-b9b6-804b39ab6e1f)
+
+
+### Community page accessibility lighthouse test
+
+Bij de lighthouse test van de community page kwamen veel van dezelfde verbeterpunten uit die ook bij de index te zien kwamen.
+
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/880772c5-81d4-42da-90a9-f1be727f58c1)
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/d87fa50d-eaa2-45c0-aa2a-81b1e64bdc72)
+
+
 
 
 ## User Test✅
