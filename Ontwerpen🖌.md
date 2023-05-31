@@ -29,4 +29,32 @@
 ## Activity Diagram🔗
 
 
-## UI States Flow🔗
+ 
+## ✨Conneccting Ui Stack✨
+
+<img width="500" alt="Schermafbeelding 2023-05-17 om 12 32 22" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/bade417f-0ba1-4967-bd65-9c0e63509141">
+
+**We begonnen met een wireflow schets met de verschillende states van de UI Stack en daarvan hebben we een breakdown schets gemaakt.**
+
+
+**WireFlow Schets**
+
+
+<img width="500" alt="Schermafbeelding 2023-05-17 om 12 32 22" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/bade417f-0ba1-4967-bd65-9c0e63509141">
+
+
+**Breakdownschets Whiteboard**
+
+
+<img width="500" alt="Schermafbeelding 2023-05-17 om 12 31 44" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/6b1a4fdb-2ef6-46fc-b9bd-a9abd42a9a80">
+
+
+**Breakdown Schets**
+
+<img width="500" alt="Schermafbeelding 2023-05-17 om 12 30 25" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/e397bb4f-5a54-4b8c-b1d8-3f351dc983fd">
+
+
+
+<img width="500" alt="Schermafbeelding 2023-05-17 om 12 30 11" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/461685ba-9231-4b77-94fd-8cdad8f8cabd">
+
+
