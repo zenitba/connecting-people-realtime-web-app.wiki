@@ -1,3 +1,3 @@
-# Adaptable🌐
-
-**Ons website staat live op Adaptable [Vini Mini Real Time](https://vini-mini-realtime.adaptable.app**
+ # Adaptable🌐
+**Ons website staat live op Adaptable**
+[Vini Mini](https://vini-mini-realtime.adaptable.app)
