@@ -68,6 +68,14 @@ Bij de lighthouse test van de community page kwamen veel van dezelfde verbeterpu
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/d87fa50d-eaa2-45c0-aa2a-81b1e64bdc72)
 
 
+### Chat page accessibility lighthouse test
+
+Bij de chatpage kwam ook goede feedback uit de lighthouse test, maar ook feedback die we al eerder hadden gehad over de kleuren:
+
+* Geef de verzend button een duidelijke naam, deze heeft nu geen naam en is dan onduidelijk voor screenreader gebruikers.
+
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/f1f9b693-736d-4a76-9859-2e98b787457a)
+
 
 
 ## User Test✅
