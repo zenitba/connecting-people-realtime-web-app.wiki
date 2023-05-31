@@ -28,8 +28,9 @@
 
 ## Activity Diagram🔗
 
+<img width="577" alt="Schermafbeelding 2023-05-31 om 22 17 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/a49c85a9-e13e-4a47-a57d-9a61fc598bc8">
 
- 
+
 ## ✨Conneccting Ui Stack✨
 
 <img width="500" alt="Schermafbeelding 2023-05-17 om 12 32 22" src="https://github.com/zenitba/connecting-people-ui-stack/assets/112856019/bade417f-0ba1-4967-bd65-9c0e63509141">
