@@ -77,5 +77,9 @@ Bij de chatpage kwam ook goede feedback uit de lighthouse test, maar ook feedbac
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/f1f9b693-736d-4a76-9859-2e98b787457a)
 
 
+Nadat ik een `title="verzend"` had toegevoegd aan de button kregen we een veel hogere score uit de test:
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/6a04368e-c016-47cf-8924-9f0cf72b97c6)
+
+
 
 ## User Test✅
