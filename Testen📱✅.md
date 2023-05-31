@@ -13,26 +13,6 @@ Ik heb even een lighthouse test gedaan voor de performance. Gelukkig kwam hier a
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/a490a737-a4bd-4bbb-aeb4-a5713457e158)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/de4217ba-9650-4c86-b43f-2e5ee84d2e7d)
 
-### Index accessibility lighthouse test
-
-Uit de accessibility test van de index kwamen nog een aantal verbeterpunten naar voren:
-
-* In de head heeft een icoon geen naam `<a href="#"><i class="fa fa-shopping-cart"></i></a>`, Dit is niet handig voor mensen met screenreader.
-* Zorg ervoor dat er in de foot alleen `<li>` items in de  `<ul>`, de `<h3>` hoort niet thuis in een list:
-```EJS
-  <ul>
-                <h3 class="footer-title">Vini Mini</h3> <!-- deze mag niet in een list -->
-                <li><a href="" class="footer-link">Producten</a></li>
-                <li><a href="" class="footer-link">Stappenplan</a></li>
-                <li><a href="" class="footer-link">Over ons</a></li>
-                <li><a href="" class="footer-link">Nieuws</a></li>
-                <li><a href="" class="footer-link">Doe de test</a></li>
-  </ul>
-```
-* Zorg ervoor dat je de header elementen h1 tot h6 in de goede volgorde gebruikt voor een goede semantiek.
-
-![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/525687b5-0c77-4cd7-8e9b-c5b2bfbb7f4b)
-![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/157ae12f-7701-4b33-b9b6-804b39ab6e1f)
 
 
 ### Community page performance lighthouse test
@@ -56,5 +36,27 @@ Bij de test van de community page was ook een aardig hoge score, met onder ander
 
 
 ## Accesbility Test✅
+
+### Index accessibility lighthouse test
+
+Uit de accessibility test van de index kwamen nog een aantal verbeterpunten naar voren:
+
+* In de head heeft een icoon geen naam `<a href="#"><i class="fa fa-shopping-cart"></i></a>`, Dit is niet handig voor mensen met screenreader.
+* Zorg ervoor dat er in de foot alleen `<li>` items in de  `<ul>`, de `<h3>` hoort niet thuis in een list:
+```EJS
+  <ul>
+                <h3 class="footer-title">Vini Mini</h3> <!-- deze mag niet in een list -->
+                <li><a href="" class="footer-link">Producten</a></li>
+                <li><a href="" class="footer-link">Stappenplan</a></li>
+                <li><a href="" class="footer-link">Over ons</a></li>
+                <li><a href="" class="footer-link">Nieuws</a></li>
+                <li><a href="" class="footer-link">Doe de test</a></li>
+  </ul>
+```
+* Zorg ervoor dat je de header elementen h1 tot h6 in de goede volgorde gebruikt voor een goede semantiek.
+
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/525687b5-0c77-4cd7-8e9b-c5b2bfbb7f4b)
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/157ae12f-7701-4b33-b9b6-804b39ab6e1f)
+
 
 ## User Test✅
