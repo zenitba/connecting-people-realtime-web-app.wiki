@@ -26,5 +26,7 @@
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/10864e2a-882d-4868-97a2-965d5121eb45)
 
 
-## Figma Wireflow🔗
+## Activity Diagram🔗
 
+
+## UI States Flow🔗
