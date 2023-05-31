@@ -1,6 +1,6 @@
 ## Performance Test✅
 
-### Index performance lighthouse test
+### Index(Roelie) performance lighthouse test
 
 Ik heb even een lighthouse test gedaan voor de performance. Gelukkig kwam hier al een hoog percentage uit wat betekend dat het al best wel goed is, maar er zouden nog enkele dingen beter kunnen: 
 
@@ -15,7 +15,7 @@ Ik heb even een lighthouse test gedaan voor de performance. Gelukkig kwam hier a
 
 
 
-### Community page performance lighthouse test
+### Community(Zenit) page performance lighthouse test
 
 Bij de test van de community page was ook een aardig hoge score, met onder andere dezelfde verbeterpunten als hierboven maar ook nog andere aandachtspunten zoals:
 
@@ -27,7 +27,7 @@ Bij de test van de community page was ook een aardig hoge score, met onder ander
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/28dfed1d-f9f7-4db7-9e1b-351eec577197)
 
 
-### Chat page performance lighthouse test
+### Chat page(Amber) performance lighthouse test
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/9f99ff77-e17c-4d3e-a55f-0d73391983e6)
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/da2bc6b5-e9a9-4633-8942-7b1eb2331e66)
@@ -37,7 +37,7 @@ Bij de test van de community page was ook een aardig hoge score, met onder ander
 
 ## Accesbility Test✅
 
-### Index accessibility lighthouse test
+### Index(Roelie) accessibility lighthouse test
 
 Uit de accessibility test van de index kwamen nog een aantal verbeterpunten naar voren:
 
@@ -60,7 +60,7 @@ Uit de accessibility test van de index kwamen nog een aantal verbeterpunten naar
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/157ae12f-7701-4b33-b9b6-804b39ab6e1f)
 
 
-### Community page accessibility lighthouse test
+### Community page(Zenit) accessibility lighthouse test
 
 Bij de lighthouse test van de community page kwamen veel van dezelfde verbeterpunten uit die ook bij de index te zien kwamen.
 
@@ -68,7 +68,12 @@ Bij de lighthouse test van de community page kwamen veel van dezelfde verbeterpu
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/d87fa50d-eaa2-45c0-aa2a-81b1e64bdc72)
 
 
-### Chat page accessibility lighthouse test
+### Na paar aanpassingen te hebben gemaakt is dit de nieuwe resultaat.
+
+
+<img width="415" alt="Schermafbeelding 2023-05-31 om 17 28 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/37c28c32-68bd-41ca-ae71-209243ced31f">
+
+### Chat page(Amber) accessibility lighthouse test
 
 Bij de chatpage kwam ook goede feedback uit de lighthouse test, maar ook feedback die we al eerder hadden gehad over de kleuren:
 
