@@ -265,3 +265,5 @@ socket.io.on("reconnect", (attempt) => {
     errorState.style.display = "none";
 });
 ```
+## Extra features
+Daarnaast wilden we nog extra features voor de chat. Dit waren uit mijn hoofd een gebruikersnaam, timestamp, hoeveel mensen er online zijn en dat je verschillende chat bubbel posities hebt voor de receiver en de sender. Ik vond dit een moeilijk onderwerp en heb dus om hulp gevraagd aan Zenit. Zij had deze features namelijk in haar deeltaak chat. Je kan er meer over lezen bij Zenit haar stukje in de bouwfase.
