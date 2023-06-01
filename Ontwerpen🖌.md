@@ -8,6 +8,7 @@ Ik heb eerst een ontwerp gemaakt op papier om even wat ideeën bij elkaar te lat
 <img src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112861033/6b213904-cee4-4108-ad84-1f5d9bf62c7e" width="500" height="600">
 
 **Digitaal ontwerp**
+
 Nadat ik had geschetst ben ik door gegaan naar het ontwerp maken in Figma. Ik heb dit gedaan om mijn ontwerp meer tot leven te wekken en weer met de kleuren te spelen, omdat ik dit nog af en toe moeilijk vind. Ik heb een mobiele versie zowel als een desktop versie gemaakt.
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/112861033/dec8af33-9f9e-4ecb-8331-6a26064f9682)
