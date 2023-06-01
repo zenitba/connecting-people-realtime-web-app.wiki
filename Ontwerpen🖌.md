@@ -12,6 +12,13 @@
 
 <img width="496" alt="Schermafbeelding 2023-05-23 om 21 01 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/4c2a8ddb-3f54-486c-8e40-b864656fb77f">
 
+### _Roelie's schetsen
+
+![IMG_20230601_144204 4153](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/ef252abc-87b2-4ad7-a5be-561f218c43aa)
+![IMG_20230601_144200 4154](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/ae3b41e2-9483-4fe5-a86c-7032c4974958)
+![IMG_20230601_144210_002 4152](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/9715f0d9-78df-4378-8b8c-314766ba5eff)
+
+
 
 ### _Roelie's Figma ontwerpen Homepage/Realtime animatie_
 
