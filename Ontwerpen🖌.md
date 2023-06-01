@@ -3,7 +3,8 @@
 ### _Amber's Figma ontwerpen Chatroom_
 **Eerste ontwerp**
 
-Ik heb eerst een ontwerp gemaakt op papier om even wat ideeën bij elkaar te laten komen. Ik heb dit ontwerp gebaseerd op mijn pin board op Pinterest. 
+Ik heb eerst een ontwerp gemaakt op papier om even wat ideeën bij elkaar te laten komen. Ik heb dit ontwerp gebaseerd op mijn pin board op Pinterest.
+ 
 <img src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112861033/6b213904-cee4-4108-ad84-1f5d9bf62c7e" width="500" height="600">
 
 **Digitaal ontwerp**
