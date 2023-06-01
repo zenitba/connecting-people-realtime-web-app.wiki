@@ -223,7 +223,7 @@ const errorState = document.querySelector(".offline");
 
 De code onderin spreekt eigenlijk voor zich omdat er comments bij staan. In de code wordt ervoor gezorgd dat de states werken zoals het moet. We hadden hier trouwens erg veel problemen mee omdat we een loader hadden en eigenlijk de `span loader` niet hadden toegevoegd aan de `chat.ejs`. Hierdoor kreeg de code eigenlijk een grote error waardoor die niet wilde werken. Ik was ook helemaal vergeten om de array toe te voegen aan de `server.js` waardoor we de hele tijd steeds meer errors kregen. 
 
-Na zelf veel proberen heb ik hulp gevraagd aan Rick en Stefan. Stefan kwam erachter dat ik de array nog moest toevoegen waardoor het uiteindelijk soort van begon te werke. Rick gaf als tip dat we de span loader er niet in hebben staan en we dan of de code weg moeten halen, of de loader gewoon moesten toevoegen. We hebben de keuze gemaakt om de loader gewoon toe te voegen waardoor de states soort van werkte.
+Na zelf veel proberen heb ik hulp gevraagd aan Rick en Stefan. Stefan kwam erachter dat ik de array nog moest toevoegen waardoor het uiteindelijk soort van begon te werken. Rick gaf als tip dat we de span loader er niet in hebben staan en we dan of de code weg moeten halen, of de loader gewoon moesten toevoegen. We hebben de keuze gemaakt om de loader gewoon toe te voegen waardoor de states soort van werkte.
 
 Uiteindelijk heb ik hulp moeten vragen aan Dorien, want Zenit en ik hadden de chat gebroken, berichten kwamen dubbel aan en we wilden nog extra features hebben. De error state kwam ook steeds knipperend het scherm in, wat niet de bedoeling is natuurlijk. Dorien heeft ons geholpen met wat code weg commenten om zo het probleem te vinden en zo was de chat weer werkende + werkende states.
 
