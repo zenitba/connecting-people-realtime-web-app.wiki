@@ -89,4 +89,8 @@ Nadat ik een `title="verzend"` had toegevoegd aan de button kregen we een veel h
 
 ## User Test✅
 
-We hebben een usertest gedaan bij Daan de feedback dat Daan ons gaf was 
+<img width="348" alt="Schermafbeelding 2023-06-01 om 10 26 54" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/d4fda556-d766-45c5-8400-22b854c03578">
+
+We hebben een usertest gedaan bij Daan de feedback dat Daan ons gaf was:
+* 1 homepage inplaats van 2
+* Bij contact de chat plaatsen
