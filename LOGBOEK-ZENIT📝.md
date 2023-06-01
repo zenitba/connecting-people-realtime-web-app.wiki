@@ -97,7 +97,7 @@ In een Activity Diagram ontwerp je de logica / structuur van je code, door de Wi
 [Wiki](https://github.com/zenitba/connecting-people-realtime-web-app/wiki/Ontwerpen🖌#conneccting-ui-stack)
 
 
-Voor de rest van de middag heb ik in de wiki de laatste puntjes nog gedocumenteerd en de read me gemaakt.
+**Voor de rest van de middag heb ik in de wiki de laatste puntjes nog gedocumenteerd en de read me gemaakt.**
 [Read Me](https://github.com/zenitba/connecting-people-realtime-web-app#readme)
 
 # W3 DONDERDAG 1-6-2023✅
