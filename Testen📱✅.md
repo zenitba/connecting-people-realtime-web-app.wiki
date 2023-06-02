@@ -85,8 +85,6 @@ Bij de chatpage kwam ook goede feedback uit de lighthouse test, maar ook feedbac
 Nadat ik een `title="verzend"` had toegevoegd aan de button kregen we een veel hogere score uit de test:
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/101579892/6a04368e-c016-47cf-8924-9f0cf72b97c6)
 
-
-
 ## User Test✅
 
 <img width="348" alt="Schermafbeelding 2023-06-01 om 10 26 54" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/d4fda556-d766-45c5-8400-22b854c03578">
@@ -94,3 +92,12 @@ Nadat ik een `title="verzend"` had toegevoegd aan de button kregen we een veel h
 We hebben een usertest gedaan bij Daan de feedback dat Daan ons gaf was:
 * 1 homepage inplaats van 2
 * Bij contact de chat plaatsen
+
+## Colour contrast Analyser (Amber)
+ 
+Voor de chat.ejs heb ik ook een test gedaan of de chat bubbels wel toegankelijk zijn qua kleuren. Het font had eerst een witte kleur, maar nu heb ik het veranderd naar donkerblauw. Ik heb dit getest met de Colour Contrast Analyser en dit is de uitkomst:
+
+![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/112861033/9beb48c1-2255-4f78-83a8-f829afd67458)
+
+
+
