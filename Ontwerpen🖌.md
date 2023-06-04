@@ -23,6 +23,11 @@ Mijn praatplaat houdt eigenlijk in dat je een Discord server joined waar je inte
 
 ![image](https://github.com/zenitba/connecting-people-realtime-web-app/assets/112861033/b36d21e6-3df6-44bf-9f03-32922f921159)
 
+### Zenit's Pub/sub metafoor schets
+<img width="586" alt="Schermafbeelding 2023-06-04 om 23 48 01" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/ab67fc58-8079-4e6d-9e1e-40ed797c11f3">
+
+### Zenit's morfologische kaart
+<img width="554" alt="Schermafbeelding 2023-06-04 om 23 48 30" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/f1c59157-784b-436b-bdf8-2872a121c25b">
 
 ### _Zenit's Figma ontwerpen Homepage Community_
 
