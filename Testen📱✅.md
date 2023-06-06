@@ -69,6 +69,10 @@ Bij de lighthouse test van de community page kwamen veel van dezelfde verbeterpu
 
 
 ### Na paar aanpassingen te hebben gemaakt is dit de nieuwe resultaat.
+De aanpassingen waren:
+* kleur veranderd van de icon
+* alt artibuut toegevoegd 
+* bij de iconen de variabele aria-hidden="true" toegevoegd.
 
 
 <img width="415" alt="Schermafbeelding 2023-05-31 om 17 28 56" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/37c28c32-68bd-41ca-ae71-209243ced31f">
